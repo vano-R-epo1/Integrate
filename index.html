@@ -1,1 +1,25 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Input Example</title>
+</head>
+<body>
 
+  <label for="userInput">Enter text:</label>
+  <input type="text" id="userInput" placeholder="Type something...">
+  <button onclick="processInput()">Submit</button>
+
+  <p id="output"></p>
+
+  <!-- 3. JavaScript Logic -->
+  <script>
+    function processInput() {
+      const text = document.getElementById("userInput").value;
+      
+      document.getElementById("output").textContent = "You entered: " + text;
+      console.log("Captured input:", text);
+    }
+  </script>
+
+</body>
+</html>
